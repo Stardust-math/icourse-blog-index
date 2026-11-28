@@ -4,11 +4,11 @@
   "consecutive_missing_after_frontier": 0,
   "highest_attempted_id": 25547,
   "highest_confirmed_user_id": 25374,
-  "last_run_id": "update-20261127T193751Z-35750460",
-  "maintenance_cursor": 25476,
+  "last_run_id": "update-20261128T193747Z-0a122a27",
+  "maintenance_cursor": 25540,
   "next_id": 23792,
   "paused_from_phase": null,
   "phase": "maintenance",
   "schema_version": 1,
-  "updated_at": "2026-11-27T19:43:11Z"
+  "updated_at": "2026-11-28T20:06:05Z"
 }
