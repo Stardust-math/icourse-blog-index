@@ -13,18 +13,18 @@
 | 指标 | 当前值 |
 |---|---:|
 | 初始化状态 | `complete` |
-| 已记录 ID | 25,603 |
-| 最高已尝试 ID | 25,603 |
-| 最高已确认用户 ID | 25,374 |
+| 已记录 ID | 25,630 |
+| 最高已尝试 ID | 25,630 |
+| 最高已确认用户 ID | 25,411 |
 | 已确认博客 | 239 |
-| 公开 / 隐藏 / 不存在 / 未决 | 24,265 / 905 / 409 / 24 |
-| 最近成功更新 | 2026-11-29T20:06:06Z |
+| 公开 / 隐藏 / 不存在 / 未决 | 24,302 / 905 / 399 / 24 |
+| 最近成功更新 | 2026-11-30T20:08:01Z |
 
 ## 博客索引
 
 | 用户 ID | 博客 | 可访问性 | 资料最后确认 |
 | ---: | --- | --- | --- |
-| [1](https://icourse.club/user/1) | [jenny42.com](http://jenny42.com/) | 已重定向 | 2026-11-06 |
+| [1](https://icourse.club/user/1) | [jenny42.com](http://jenny42.com/) | 可访问 | 2026-11-06 |
 | [2](https://icourse.club/user/2) | [01.me](https://01.me/) | 可访问 | 2026-11-06 |
 | [4](https://icourse.club/user/4) | [zhengzihan.com](https://zhengzihan.com/) | HTTP 5xx | 2026-11-06 |
 | [10](https://icourse.club/user/10) | [cvhc.cc](https://cvhc.cc/) | 可访问 | 2026-11-06 |
@@ -107,7 +107,7 @@
 | [3423](https://icourse.club/user/3423) | [home.ustc.edu.cn/~wxl20010508](http://home.ustc.edu.cn/~wxl20010508) | HTTP 4xx | 2026-11-06 |
 | [3440](https://icourse.club/user/3440) | [home.ustc.edu.cn/~zyx240014](http://home.ustc.edu.cn/~zyx240014) | HTTP 4xx | 2026-11-06 |
 | [3502](https://icourse.club/user/3502) | [home.ustc.edu.cn/~lyq010303](http://home.ustc.edu.cn/~lyq010303/) | 可访问 | 2026-11-06 |
-| [3537](https://icourse.club/user/3537) | [scholar.google.com/citations](https://scholar.google.com/citations?user=JD58ZWQAAAAJ&hl=zh-CN) | 待复核 | 2026-11-06 |
+| [3537](https://icourse.club/user/3537) | [scholar.google.com/citations](https://scholar.google.com/citations?user=JD58ZWQAAAAJ&hl=zh-CN) | 可访问 | 2026-11-06 |
 | [3552](https://icourse.club/user/3552) | [jiming.site](https://jiming.site/) | 可访问 | 2026-11-06 |
 | [3598](https://icourse.club/user/3598) | [www.zhihu.com/people/liu-xing-yu-72-53](https://www.zhihu.com/people/liu-xing-yu-72-53) | 拒绝自动检查 | 2026-11-06 |
 | [3601](https://icourse.club/user/3601) | [he-jiazhi.github.io](https://he-jiazhi.github.io/) | 可访问 | 2026-11-06 |
@@ -192,7 +192,7 @@
 | [8883](https://icourse.club/user/8883) | [yinxingxue.github.io](https://yinxingxue.github.io/) | 可访问 | 2026-11-06 |
 | [8933](https://icourse.club/user/8933) | [wenhaoyu1998.github.io](https://wenhaoyu1998.github.io/) | HTTP 4xx | 2026-11-06 |
 | [9263](https://icourse.club/user/9263) | [smart-ustc.github.io](https://smart-ustc.github.io/) | 可访问 | 2026-11-06 |
-| [9332](https://icourse.club/user/9332) | [blog.huarenjian.cn](https://blog.huarenjian.cn/) | TLS 错误 | 2026-11-06 |
+| [9332](https://icourse.club/user/9332) | [blog.huarenjian.cn](https://blog.huarenjian.cn/) | DNS 错误 | 2026-11-06 |
 | [9427](https://icourse.club/user/9427) | [gzy02.github.io](https://gzy02.github.io/) | 可访问 | 2026-11-06 |
 | [9462](https://icourse.club/user/9462) | [ys.mihoyo.com](http://ys.mihoyo.com/) | 已重定向 | 2026-11-06 |
 | [9558](https://icourse.club/user/9558) | [fuchow.github.io](https://fuchow.github.io/) | 可访问 | 2026-11-06 |
@@ -222,7 +222,7 @@
 | [11874](https://icourse.club/user/11874) | [phiyu.github.io](https://phiyu.github.io/) | 已重定向 | 2026-11-06 |
 | [11925](https://icourse.club/user/11925) | [siecho-garden-git-main-siecho-yins-projects.vercel.app](https://siecho-garden-git-main-siecho-yins-projects.vercel.app/) | 可访问 | 2026-11-06 |
 | [11997](https://icourse.club/user/11997) | [www.zhihu.com/people/randolph-36-94-59](https://www.zhihu.com/people/randolph-36-94-59) | 拒绝自动检查 | 2026-11-06 |
-| [12022](https://icourse.club/user/12022) | [www.deartutu.com](http://www.deartutu.com/) | 可访问 | 2026-11-06 |
+| [12022](https://icourse.club/user/12022) | [www.deartutu.com](http://www.deartutu.com/) | 待复核 | 2026-11-06 |
 | [12186](https://icourse.club/user/12186) | [github.com/yzguo](https://github.com/yzguo) | 可访问 | 2026-11-06 |
 | [12276](https://icourse.club/user/12276) | [xef2.top](https://xef2.top/) | 可访问 | 2026-11-06 |
 | [12308](https://icourse.club/user/12308) | [bauklotze.vercel.app](https://bauklotze.vercel.app/) | 可访问 | 2026-11-06 |
@@ -248,7 +248,7 @@
 | [13964](https://icourse.club/user/13964) | [jackyzhang26.github.io](https://jackyzhang26.github.io/) | 可访问 | 2026-11-06 |
 | [14464](https://icourse.club/user/14464) | [crazyaiden233.github.io](https://crazyaiden233.github.io/) | 可访问 | 2026-11-06 |
 | [15351](https://icourse.club/user/15351) | [jingyizhang05.github.io](https://jingyizhang05.github.io/) | 可访问 | 2026-11-06 |
-| [15982](https://icourse.club/user/15982) | [lodetech.ustc.edu.cn](http://lodetech.ustc.edu.cn/) | 可访问 | 2026-11-06 |
+| [15982](https://icourse.club/user/15982) | [lodetech.ustc.edu.cn](http://lodetech.ustc.edu.cn/) | 待复核 | 2026-11-06 |
 | [16379](https://icourse.club/user/16379) | [staff.ustc.edu.cn/~hzli](http://staff.ustc.edu.cn/~hzli/) | 可访问 | 2026-11-06 |
 | [16384](https://icourse.club/user/16384) | [kdelab.ustc.edu.cn/~jpq](https://kdelab.ustc.edu.cn/~jpq/) | 可访问 | 2026-11-06 |
 | [16453](https://icourse.club/user/16453) | [www.lylighte.cc](https://www.lylighte.cc/) | 可访问 | 2026-11-06 |

@@ -1,5 +1,5 @@
 user_id,profile_url,blog_url,health_status,last_confirmed_at
-1,https://icourse.club/user/1,http://jenny42.com/,redirected,2026-11-06T00:36:14Z
+1,https://icourse.club/user/1,http://jenny42.com/,reachable,2026-11-06T00:36:14Z
 2,https://icourse.club/user/2,https://01.me/,reachable,2026-11-06T00:36:17Z
 4,https://icourse.club/user/4,https://zhengzihan.com/,server_error,2026-11-06T00:36:20Z
 10,https://icourse.club/user/10,https://cvhc.cc/,reachable,2026-11-06T00:36:23Z
@@ -82,7 +82,7 @@ user_id,profile_url,blog_url,health_status,last_confirmed_at
 3423,https://icourse.club/user/3423,http://home.ustc.edu.cn/~wxl20010508,client_error,2026-11-06T00:40:16Z
 3440,https://icourse.club/user/3440,http://home.ustc.edu.cn/~zyx240014,client_error,2026-11-06T00:40:19Z
 3502,https://icourse.club/user/3502,http://home.ustc.edu.cn/~lyq010303/,reachable,2026-11-06T00:40:22Z
-3537,https://icourse.club/user/3537,https://scholar.google.com/citations?user=JD58ZWQAAAAJ&hl=zh-CN,pending_failure,2026-11-06T00:40:25Z
+3537,https://icourse.club/user/3537,https://scholar.google.com/citations?user=JD58ZWQAAAAJ&hl=zh-CN,reachable,2026-11-06T00:40:25Z
 3552,https://icourse.club/user/3552,https://jiming.site/,reachable,2026-11-06T00:40:28Z
 3598,https://icourse.club/user/3598,https://www.zhihu.com/people/liu-xing-yu-72-53,blocked,2026-11-06T00:40:31Z
 3601,https://icourse.club/user/3601,https://he-jiazhi.github.io/,reachable,2026-11-06T00:40:34Z
@@ -167,7 +167,7 @@ user_id,profile_url,blog_url,health_status,last_confirmed_at
 8883,https://icourse.club/user/8883,https://yinxingxue.github.io/,reachable,2026-11-06T00:44:31Z
 8933,https://icourse.club/user/8933,https://wenhaoyu1998.github.io/,client_error,2026-11-06T00:44:34Z
 9263,https://icourse.club/user/9263,https://smart-ustc.github.io/,reachable,2026-11-06T00:44:37Z
-9332,https://icourse.club/user/9332,https://blog.huarenjian.cn/,tls_error,2026-11-06T00:44:41Z
+9332,https://icourse.club/user/9332,https://blog.huarenjian.cn/,dns_error,2026-11-06T00:44:41Z
 9427,https://icourse.club/user/9427,https://gzy02.github.io/,reachable,2026-11-06T00:44:43Z
 9462,https://icourse.club/user/9462,http://ys.mihoyo.com/,redirected,2026-11-06T00:44:47Z
 9558,https://icourse.club/user/9558,https://fuchow.github.io/,reachable,2026-11-06T00:44:50Z
@@ -197,7 +197,7 @@ user_id,profile_url,blog_url,health_status,last_confirmed_at
 11874,https://icourse.club/user/11874,https://phiyu.github.io/,redirected,2026-11-06T00:46:04Z
 11925,https://icourse.club/user/11925,https://siecho-garden-git-main-siecho-yins-projects.vercel.app/,reachable,2026-11-06T00:46:06Z
 11997,https://icourse.club/user/11997,https://www.zhihu.com/people/randolph-36-94-59,blocked,2026-11-06T00:46:09Z
-12022,https://icourse.club/user/12022,http://www.deartutu.com/,reachable,2026-11-06T00:46:12Z
+12022,https://icourse.club/user/12022,http://www.deartutu.com/,pending_failure,2026-11-06T00:46:12Z
 12186,https://icourse.club/user/12186,https://github.com/yzguo,reachable,2026-11-06T00:46:15Z
 12276,https://icourse.club/user/12276,https://xef2.top/,reachable,2026-11-06T00:46:18Z
 12308,https://icourse.club/user/12308,https://bauklotze.vercel.app/,reachable,2026-11-06T00:46:21Z
@@ -223,7 +223,7 @@ user_id,profile_url,blog_url,health_status,last_confirmed_at
 13964,https://icourse.club/user/13964,https://jackyzhang26.github.io/,reachable,2026-11-06T00:47:21Z
 14464,https://icourse.club/user/14464,https://crazyaiden233.github.io/,reachable,2026-11-06T00:47:24Z
 15351,https://icourse.club/user/15351,https://jingyizhang05.github.io/,reachable,2026-11-06T00:47:27Z
-15982,https://icourse.club/user/15982,http://lodetech.ustc.edu.cn/,reachable,2026-11-06T00:47:29Z
+15982,https://icourse.club/user/15982,http://lodetech.ustc.edu.cn/,pending_failure,2026-11-06T00:47:29Z
 16379,https://icourse.club/user/16379,http://staff.ustc.edu.cn/~hzli/,reachable,2026-11-06T00:47:32Z
 16384,https://icourse.club/user/16384,https://kdelab.ustc.edu.cn/~jpq/,reachable,2026-11-06T00:47:35Z
 16453,https://icourse.club/user/16453,https://www.lylighte.cc/,reachable,2026-11-06T00:47:39Z
