@@ -13,12 +13,12 @@
 | 指标 | 当前值 |
 |---|---:|
 | 初始化状态 | `complete` |
-| 已记录 ID | 25,630 |
-| 最高已尝试 ID | 25,630 |
+| 已记录 ID | 25,667 |
+| 最高已尝试 ID | 25,667 |
 | 最高已确认用户 ID | 25,482 |
 | 已确认博客 | 239 |
-| 公开 / 隐藏 / 不存在 / 未决 | 24,360 / 905 / 341 / 24 |
-| 最近成功更新 | 2026-12-03T20:08:29Z |
+| 公开 / 隐藏 / 不存在 / 未决 | 24,360 / 905 / 378 / 24 |
+| 最近成功更新 | 2026-12-04T20:06:20Z |
 
 ## 博客索引
 
@@ -248,7 +248,7 @@
 | [13964](https://icourse.club/user/13964) | [jackyzhang26.github.io](https://jackyzhang26.github.io/) | 可访问 | 2026-11-06 |
 | [14464](https://icourse.club/user/14464) | [crazyaiden233.github.io](https://crazyaiden233.github.io/) | 可访问 | 2026-11-06 |
 | [15351](https://icourse.club/user/15351) | [jingyizhang05.github.io](https://jingyizhang05.github.io/) | 可访问 | 2026-11-06 |
-| [15982](https://icourse.club/user/15982) | [lodetech.ustc.edu.cn](http://lodetech.ustc.edu.cn/) | 检查超时 | 2026-11-06 |
+| [15982](https://icourse.club/user/15982) | [lodetech.ustc.edu.cn](http://lodetech.ustc.edu.cn/) | 可访问 | 2026-11-06 |
 | [16379](https://icourse.club/user/16379) | [staff.ustc.edu.cn/~hzli](http://staff.ustc.edu.cn/~hzli/) | 可访问 | 2026-11-06 |
 | [16384](https://icourse.club/user/16384) | [kdelab.ustc.edu.cn/~jpq](https://kdelab.ustc.edu.cn/~jpq/) | 可访问 | 2026-11-06 |
 | [16453](https://icourse.club/user/16453) | [www.lylighte.cc](https://www.lylighte.cc/) | 可访问 | 2026-11-06 |
