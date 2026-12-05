@@ -13,12 +13,12 @@
 | 指标 | 当前值 |
 |---|---:|
 | 初始化状态 | `complete` |
-| 已记录 ID | 25,667 |
-| 最高已尝试 ID | 25,667 |
+| 已记录 ID | 25,731 |
+| 最高已尝试 ID | 25,731 |
 | 最高已确认用户 ID | 25,482 |
 | 已确认博客 | 239 |
-| 公开 / 隐藏 / 不存在 / 未决 | 24,360 / 905 / 378 / 24 |
-| 最近成功更新 | 2026-12-04T20:06:20Z |
+| 公开 / 隐藏 / 不存在 / 未决 | 24,360 / 905 / 442 / 24 |
+| 最近成功更新 | 2026-12-05T20:06:01Z |
 
 ## 博客索引
 
@@ -39,7 +39,7 @@
 | [316](https://icourse.club/user/316) | [www.zhihu.com/people/gai-nie-39](http://www.zhihu.com/people/gai-nie-39) | 拒绝自动检查 | 2026-11-06 |
 | [320](https://icourse.club/user/320) | [ewind.us](http://ewind.us/) | 已重定向 | 2026-11-06 |
 | [385](https://icourse.club/user/385) | [eipi10ydz.github.io](http://eipi10ydz.github.io/) | 已重定向 | 2026-11-06 |
-| [397](https://icourse.club/user/397) | [parlorpink.weebly.com](http://parlorpink.weebly.com/) | 拒绝自动检查 | 2026-11-06 |
+| [397](https://icourse.club/user/397) | [parlorpink.weebly.com](http://parlorpink.weebly.com/) | HTTP 4xx | 2026-11-06 |
 | [444](https://icourse.club/user/444) | [home.ustc.edu.cn/~ming9510](http://home.ustc.edu.cn/~ming9510) | HTTP 4xx | 2026-11-06 |
 | [450](https://icourse.club/user/450) | [0x01.me](http://0x01.me/) | 已重定向 | 2026-11-06 |
 | [455](https://icourse.club/user/455) | [ustczf.com](http://ustczf.com/) | 拒绝自动检查 | 2026-11-06 |
