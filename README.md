@@ -13,12 +13,12 @@
 | 指标 | 当前值 |
 |---|---:|
 | 初始化状态 | `complete` |
-| 已记录 ID | 25,738 |
-| 最高已尝试 ID | 25,738 |
+| 已记录 ID | 25,795 |
+| 最高已尝试 ID | 25,795 |
 | 最高已确认用户 ID | 25,561 |
-| 已确认博客 | 239 |
-| 公开 / 隐藏 / 不存在 / 未决 | 24,436 / 906 / 372 / 24 |
-| 最近成功更新 | 2026-12-09T20:07:41Z |
+| 已确认博客 | 240 |
+| 公开 / 隐藏 / 不存在 / 未决 | 24,437 / 906 / 429 / 23 |
+| 最近成功更新 | 2026-12-10T20:07:57Z |
 
 ## 博客索引
 
@@ -257,6 +257,7 @@
 | [17487](https://icourse.club/user/17487) | [enthusjast.cc](http://enthusjast.cc/) | DNS 错误 | 2026-12-06 |
 | [17706](https://icourse.club/user/17706) | [staff.ustc.edu.cn/~dinggj/index.html](http://staff.ustc.edu.cn/~dinggj/index.html) | 可访问 | 2026-12-06 |
 | [17760](https://icourse.club/user/17760) | [www.yuanshen.com](https://www.yuanshen.com/) | 可访问 | 2026-12-06 |
+| [20135](https://icourse.club/user/20135) | [zongxinstar.github.io/Nova-United](https://zongxinstar.github.io/Nova-United/) | 可访问 | 2026-12-10 |
 | [20161](https://icourse.club/user/20161) | [www.hfnl.ustc.edu.cn/detail](http://www.hfnl.ustc.edu.cn/detail?id=11324) | HTTP 4xx | 2026-12-08 |
 | [21241](https://icourse.club/user/21241) | [faculty.ustc.edu.cn/wuxinyu/zh\_CN/index.htm](http://faculty.ustc.edu.cn/wuxinyu/zh_CN/index.htm) | 可访问 | 2026-12-08 |
 | [21349](https://icourse.club/user/21349) | [learn.microsoft.com/en-us/windows/win32/api/winuser/ns-winuser-drawitemstruct](https://learn.microsoft.com/en-us/windows/win32/api/winuser/ns-winuser-drawitemstruct) | 可访问 | 2026-12-08 |
