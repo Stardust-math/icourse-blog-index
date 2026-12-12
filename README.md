@@ -15,10 +15,10 @@
 | 初始化状态 | `complete` |
 | 已记录 ID | 25,817 |
 | 最高已尝试 ID | 25,817 |
-| 最高已确认用户 ID | 25,603 |
-| 已确认博客 | 240 |
-| 公开 / 隐藏 / 不存在 / 未决 | 24,478 / 907 / 409 / 23 |
-| 最近成功更新 | 2026-12-11T20:09:14Z |
+| 最高已确认用户 ID | 25,667 |
+| 已确认博客 | 241 |
+| 公开 / 隐藏 / 不存在 / 未决 | 24,542 / 907 / 345 / 23 |
+| 最近成功更新 | 2026-12-12T20:09:44Z |
 
 ## 博客索引
 
@@ -169,6 +169,7 @@
 | [7088](https://icourse.club/user/7088) | [home.ustc.edu.cn/~liangjh](http://home.ustc.edu.cn/~liangjh/) | 可访问 | 2026-12-06 |
 | [7214](https://icourse.club/user/7214) | [www.cztcode.com](http://www.cztcode.com/) | 已重定向 | 2026-12-06 |
 | [7230](https://icourse.club/user/7230) | [www.cnblogs.com/wysngblogs](https://www.cnblogs.com/wysngblogs/) | 已重定向 | 2026-12-06 |
+| [7302](https://icourse.club/user/7302) | [ricepud.com](http://ricepud.com/) | 可访问 | 2026-12-12 |
 | [7395](https://icourse.club/user/7395) | [langlang-02.github.io](https://langlang-02.github.io/) | 可访问 | 2026-12-06 |
 | [7572](https://icourse.club/user/7572) | [ustc.edu.cn](http://ustc.edu.cn/) | 可访问 | 2026-12-06 |
 | [7732](https://icourse.club/user/7732) | [xuemo.com](http://xuemo.com/) | 已重定向 | 2026-12-06 |

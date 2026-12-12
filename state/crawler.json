@@ -3,12 +3,12 @@
   "boundary_confirmation_pending": false,
   "consecutive_missing_after_frontier": 0,
   "highest_attempted_id": 25817,
-  "highest_confirmed_user_id": 25603,
-  "last_run_id": "update-20261211T193848Z-9185cc4a",
-  "maintenance_cursor": 25604,
+  "highest_confirmed_user_id": 25667,
+  "last_run_id": "update-20261212T193818Z-710d57de",
+  "maintenance_cursor": 25668,
   "next_id": 23792,
   "paused_from_phase": null,
   "phase": "maintenance",
   "schema_version": 1,
-  "updated_at": "2026-12-11T20:09:14Z"
+  "updated_at": "2026-12-12T20:09:44Z"
 }
