@@ -1,19 +1,19 @@
 {
   "blog_count": 241,
-  "generated_at": "2026-12-12T20:09:44Z",
+  "generated_at": "2026-12-13T20:07:12Z",
   "highest_attempted_id": 25817,
-  "highest_confirmed_user_id": 25667,
-  "highest_existing_user_id": 25667,
+  "highest_confirmed_user_id": 25682,
+  "highest_existing_user_id": 25682,
   "initialization_status": "complete",
-  "last_successful_run_at": "2026-12-12T20:09:44Z",
+  "last_successful_run_at": "2026-12-13T20:07:12Z",
   "phase": "maintenance",
   "profile_status_counts": {
     "hidden": 907,
-    "missing": 345,
-    "public": 24542,
+    "missing": 330,
+    "public": 24557,
     "unknown": 23
   },
   "record_count": 25817,
   "schema_version": 1,
-  "updated_at": "2026-12-12T20:09:44Z"
+  "updated_at": "2026-12-13T20:07:12Z"
 }
