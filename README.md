@@ -16,9 +16,9 @@
 | 已记录 ID | 25,817 |
 | 最高已尝试 ID | 25,817 |
 | 最高已确认用户 ID | 25,682 |
-| 已确认博客 | 241 |
+| 已确认博客 | 242 |
 | 公开 / 隐藏 / 不存在 / 未决 | 24,557 / 907 / 330 / 23 |
-| 最近成功更新 | 2026-12-13T20:07:12Z |
+| 最近成功更新 | 2026-12-14T20:07:30Z |
 
 ## 博客索引
 
@@ -172,7 +172,7 @@
 | [7302](https://icourse.club/user/7302) | [ricepud.com](http://ricepud.com/) | 可访问 | 2026-12-12 |
 | [7395](https://icourse.club/user/7395) | [langlang-02.github.io](https://langlang-02.github.io/) | 可访问 | 2026-12-06 |
 | [7572](https://icourse.club/user/7572) | [ustc.edu.cn](http://ustc.edu.cn/) | 可访问 | 2026-12-06 |
-| [7732](https://icourse.club/user/7732) | [xuemo.com](http://xuemo.com/) | 已重定向 | 2026-12-06 |
+| [7732](https://icourse.club/user/7732) | [xuemo.com](http://xuemo.com/) | 已重定向 | 2026-12-14 |
 | [7845](https://icourse.club/user/7845) | [lyuchangle2006.github.io](https://lyuchangle2006.github.io/) | 可访问 | 2026-12-06 |
 | [7858](https://icourse.club/user/7858) | [academic.mmdustc.top](https://academic.mmdustc.top/) | 可访问 | 2026-12-06 |
 | [7882](https://icourse.club/user/7882) | [yibowang2004.github.io](http://yibowang2004.github.io/) | 已重定向 | 2026-12-06 |
@@ -186,6 +186,7 @@
 | [8139](https://icourse.club/user/8139) | [pems.ustc.edu.cn](http://pems.ustc.edu.cn/) | 可访问 | 2026-12-06 |
 | [8183](https://icourse.club/user/8183) | [www.azarai.top](http://www.azarai.top/) | TLS 错误 | 2026-12-06 |
 | [8318](https://icourse.club/user/8318) | [m.bilibili.com/video/BV1kW41147uB](https://m.bilibili.com/video/BV1kW41147uB) | 已重定向 | 2026-12-06 |
+| [8497](https://icourse.club/user/8497) | [chatgpt.com](http://chatgpt.com/) | 已重定向 | 2026-12-14 |
 | [8672](https://icourse.club/user/8672) | [changshuoshen.github.io](https://changshuoshen.github.io/) | 可访问 | 2026-12-06 |
 | [8745](https://icourse.club/user/8745) | [github.com/XhyDds](https://github.com/XhyDds) | 可访问 | 2026-12-06 |
 | [8815](https://icourse.club/user/8815) | [cs.ustc.edu.cn/2020/0906/c23239a460115/page.htm](http://cs.ustc.edu.cn/2020/0906/c23239a460115/page.htm) | 可访问 | 2026-12-06 |
@@ -234,12 +235,12 @@
 | [12545](https://icourse.club/user/12545) | [marx.ustc.edu.cn/2025/0304/c30298a675471/page.htm](https://marx.ustc.edu.cn/2025/0304/c30298a675471/page.htm) | 可访问 | 2026-12-06 |
 | [12883](https://icourse.club/user/12883) | [baike.baidu.com/item/%E7%BB%B4%E5%B0%BC/4322](https://baike.baidu.com/item/%E7%BB%B4%E5%B0%BC/4322) | 拒绝自动检查 | 2026-12-06 |
 | [12895](https://icourse.club/user/12895) | [lianghw.ustc.edu.cn/index.php](http://lianghw.ustc.edu.cn/index.php) | 可访问 | 2026-12-06 |
-| [12915](https://icourse.club/user/12915) | [chat.qwen.ai](https://chat.qwen.ai/) | 可访问 | 2026-11-14 |
+| [12915](https://icourse.club/user/12915) | [chat.qwen.ai](https://chat.qwen.ai/) | 可访问 | 2026-12-14 |
 | [12918](https://icourse.club/user/12918) | [www.teach.ustc.edu.cn](https://www.teach.ustc.edu.cn/) | 可访问 | 2026-12-06 |
 | [12989](https://icourse.club/user/12989) | [poorotterbob.github.io](https://poorotterbob.github.io/) | HTTP 4xx | 2026-12-06 |
 | [13285](https://icourse.club/user/13285) | [faculty.ustc.edu.cn/songguofeng/zh\_CN/index.htm](https://faculty.ustc.edu.cn/songguofeng/zh_CN/index.htm) | 可访问 | 2026-12-06 |
 | [13356](https://icourse.club/user/13356) | [mirawind.top](https://mirawind.top/) | 已重定向 | 2026-12-06 |
-| [13365](https://icourse.club/user/13365) | [blog.1nvictus.me](https://blog.1nvictus.me/) | 可访问 | 2026-11-14 |
+| [13365](https://icourse.club/user/13365) | [blog.1nvictus.me](https://blog.1nvictus.me/) | 待复核 | 2026-11-14 |
 | [13482](https://icourse.club/user/13482) | [sulcop5.github.io](http://sulcop5.github.io/) | 已重定向 | 2026-12-06 |
 | [13508](https://icourse.club/user/13508) | [ai.com](http://ai.com/) | 已重定向 | 2026-12-06 |
 | [13520](https://icourse.club/user/13520) | [lunarkn1ght.github.io](http://lunarkn1ght.github.io/) | 已重定向 | 2026-12-06 |

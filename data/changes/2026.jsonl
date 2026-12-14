@@ -2655,3 +2655,4 @@
 {"changed_at":"2026-12-13T19:39:41Z","event_id":"f358804e5ddbb271f23e4d5a","kind":"profile_status","new_value":"public","old_value":"missing","run_id":"update-20261213T193819Z-95638729","user_id":25681}
 {"changed_at":"2026-12-13T19:39:48Z","event_id":"3d9265a09dbe66460d050942","kind":"blog_changed","new_value":{"status":"absent","url":null},"old_value":{"status":"unknown","url":null},"run_id":"update-20261213T193819Z-95638729","user_id":25682}
 {"changed_at":"2026-12-13T19:39:48Z","event_id":"527ee50bbb3f20da9da979bc","kind":"profile_status","new_value":"public","old_value":"missing","run_id":"update-20261213T193819Z-95638729","user_id":25682}
+{"changed_at":"2026-12-14T19:58:26Z","event_id":"282810ebe68e1d5f591de731","kind":"blog_added","new_value":{"status":"present","url":"http://chatgpt.com/"},"old_value":{"status":"absent","url":null},"run_id":"update-20261214T193918Z-0968b95c","user_id":8497}
