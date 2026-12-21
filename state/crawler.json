@@ -2,13 +2,13 @@
   "boundary_candidate_start": null,
   "boundary_confirmation_pending": false,
   "consecutive_missing_after_frontier": 0,
-  "highest_attempted_id": 25938,
-  "highest_confirmed_user_id": 25903,
-  "last_run_id": "update-20261220T193746Z-9da8988c",
-  "maintenance_cursor": 25924,
+  "highest_attempted_id": 25987,
+  "highest_confirmed_user_id": 25952,
+  "last_run_id": "update-20261221T193747Z-c03188b6",
+  "maintenance_cursor": 25988,
   "next_id": 23792,
   "paused_from_phase": null,
   "phase": "maintenance",
   "schema_version": 1,
-  "updated_at": "2026-12-20T20:08:05Z"
+  "updated_at": "2026-12-21T20:06:50Z"
 }
