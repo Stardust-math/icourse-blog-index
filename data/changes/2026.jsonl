@@ -3135,3 +3135,5 @@
 {"changed_at":"2026-12-21T19:39:17Z","event_id":"f1ee6d5d43926bc4dfff9c89","kind":"profile_status","new_value":"public","old_value":"missing","run_id":"update-20261221T193747Z-c03188b6","user_id":25938}
 {"changed_at":"2026-12-21T19:57:00Z","event_id":"74b3bd8d8332b352d104fc9b","kind":"blog_changed","new_value":{"status":"unknown","url":null},"old_value":{"status":"absent","url":null},"run_id":"update-20261221T193747Z-c03188b6","user_id":12237}
 {"changed_at":"2026-12-21T19:57:00Z","event_id":"a07ed8043bb4318f3e02866d","kind":"profile_status","new_value":"hidden","old_value":"public","run_id":"update-20261221T193747Z-c03188b6","user_id":12237}
+{"changed_at":"2026-12-22T19:48:31Z","event_id":"072e7182a3e0b5439423d948","kind":"profile_status","new_value":"hidden","old_value":"public","run_id":"update-20261222T193736Z-271412d3","user_id":12622}
+{"changed_at":"2026-12-22T19:48:31Z","event_id":"43f89f0cab27f0c67ba484e4","kind":"blog_changed","new_value":{"status":"unknown","url":null},"old_value":{"status":"absent","url":null},"run_id":"update-20261222T193736Z-271412d3","user_id":12622}

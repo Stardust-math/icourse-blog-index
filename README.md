@@ -13,12 +13,12 @@
 | 指标 | 当前值 |
 |---|---:|
 | 初始化状态 | `complete` |
-| 已记录 ID | 25,987 |
-| 最高已尝试 ID | 25,987 |
+| 已记录 ID | 26,051 |
+| 最高已尝试 ID | 26,051 |
 | 最高已确认用户 ID | 25,952 |
 | 已确认博客 | 242 |
-| 公开 / 隐藏 / 不存在 / 未决 | 24,802 / 912 / 250 / 23 |
-| 最近成功更新 | 2026-12-21T20:06:50Z |
+| 公开 / 隐藏 / 不存在 / 未决 | 24,801 / 913 / 314 / 23 |
+| 最近成功更新 | 2026-12-22T20:05:47Z |
 
 ## 博客索引
 
@@ -50,7 +50,7 @@
 | [511](https://icourse.club/user/511) | [ustchhy.me](http://ustchhy.me/) | DNS 错误 | 2026-12-06 |
 | [583](https://icourse.club/user/583) | [www.songchaow.cn](http://www.songchaow.cn/) | 已重定向 | 2026-12-06 |
 | [601](https://icourse.club/user/601) | [home.ustc.edu.cn/~zt001062](http://home.ustc.edu.cn/~zt001062) | HTTP 4xx | 2026-12-06 |
-| [634](https://icourse.club/user/634) | [cims.nyu.edu/~lz2088](http://cims.nyu.edu/~lz2088) | 拒绝自动检查 | 2026-12-06 |
+| [634](https://icourse.club/user/634) | [cims.nyu.edu/~lz2088](http://cims.nyu.edu/~lz2088) | 已重定向 | 2026-12-06 |
 | [754](https://icourse.club/user/754) | [nirvana.blog.ustc.edu.cn](http://nirvana.blog.ustc.edu.cn/) | DNS 错误 | 2026-12-06 |
 | [777](https://icourse.club/user/777) | [rbword.blog.ustc.edu.cn](http://rbword.blog.ustc.edu.cn/) | DNS 错误 | 2026-12-06 |
 | [790](https://icourse.club/user/790) | [home.ustc.edu.cn/~xiangrui](http://home.ustc.edu.cn/~xiangrui) | HTTP 4xx | 2026-12-06 |
@@ -186,7 +186,7 @@
 | [8139](https://icourse.club/user/8139) | [pems.ustc.edu.cn](http://pems.ustc.edu.cn/) | 可访问 | 2026-12-06 |
 | [8183](https://icourse.club/user/8183) | [www.azarai.top](http://www.azarai.top/) | TLS 错误 | 2026-12-06 |
 | [8318](https://icourse.club/user/8318) | [m.bilibili.com/video/BV1kW41147uB](https://m.bilibili.com/video/BV1kW41147uB) | 已重定向 | 2026-12-06 |
-| [8497](https://icourse.club/user/8497) | [chatgpt.com](http://chatgpt.com/) | 已重定向 | 2026-12-14 |
+| [8497](https://icourse.club/user/8497) | [chatgpt.com](http://chatgpt.com/) | 已重定向 | 2026-12-22 |
 | [8672](https://icourse.club/user/8672) | [changshuoshen.github.io](https://changshuoshen.github.io/) | 可访问 | 2026-12-06 |
 | [8745](https://icourse.club/user/8745) | [github.com/XhyDds](https://github.com/XhyDds) | 可访问 | 2026-12-06 |
 | [8815](https://icourse.club/user/8815) | [cs.ustc.edu.cn/2020/0906/c23239a460115/page.htm](http://cs.ustc.edu.cn/2020/0906/c23239a460115/page.htm) | 可访问 | 2026-12-06 |
