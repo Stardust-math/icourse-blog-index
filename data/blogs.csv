@@ -14,7 +14,7 @@ user_id,profile_url,blog_url,health_status,last_confirmed_at
 316,https://icourse.club/user/316,http://www.zhihu.com/people/gai-nie-39,blocked,2026-12-06T19:45:02Z
 320,https://icourse.club/user/320,http://ewind.us/,redirected,2026-12-06T19:45:05Z
 385,https://icourse.club/user/385,http://eipi10ydz.github.io/,redirected,2026-12-06T19:45:09Z
-397,https://icourse.club/user/397,http://parlorpink.weebly.com/,blocked,2026-12-06T19:45:11Z
+397,https://icourse.club/user/397,http://parlorpink.weebly.com/,client_error,2026-12-06T19:45:11Z
 444,https://icourse.club/user/444,http://home.ustc.edu.cn/~ming9510,client_error,2026-12-06T19:45:14Z
 450,https://icourse.club/user/450,http://0x01.me/,redirected,2026-12-06T19:45:17Z
 455,https://icourse.club/user/455,http://ustczf.com/,blocked,2026-12-06T19:45:20Z
@@ -226,6 +226,7 @@ user_id,profile_url,blog_url,health_status,last_confirmed_at
 14464,https://icourse.club/user/14464,https://crazyaiden233.github.io/,reachable,2026-12-06T19:55:26Z
 15351,https://icourse.club/user/15351,https://jingyizhang05.github.io/,reachable,2026-12-06T19:55:29Z
 15982,https://icourse.club/user/15982,http://lodetech.ustc.edu.cn/,reachable,2026-12-06T19:55:32Z
+16112,https://icourse.club/user/16112,https://lifelessrat2.github.io/,reachable,2026-12-29T19:45:40Z
 16379,https://icourse.club/user/16379,http://staff.ustc.edu.cn/~hzli/,reachable,2026-12-06T19:55:35Z
 16384,https://icourse.club/user/16384,https://kdelab.ustc.edu.cn/~jpq/,reachable,2026-12-06T19:55:39Z
 16453,https://icourse.club/user/16453,https://www.lylighte.cc/,reachable,2026-12-06T19:55:41Z

@@ -13,12 +13,12 @@
 | 指标 | 当前值 |
 |---|---:|
 | 初始化状态 | `complete` |
-| 已记录 ID | 26,208 |
-| 最高已尝试 ID | 26,208 |
-| 最高已确认用户 ID | 26,179 |
-| 已确认博客 | 242 |
-| 公开 / 隐藏 / 不存在 / 未决 | 25,021 / 920 / 244 / 23 |
-| 最近成功更新 | 2026-12-28T20:09:17Z |
+| 已记录 ID | 26,243 |
+| 最高已尝试 ID | 26,243 |
+| 最高已确认用户 ID | 26,243 |
+| 已确认博客 | 243 |
+| 公开 / 隐藏 / 不存在 / 未决 | 25,084 / 921 / 215 / 23 |
+| 最近成功更新 | 2026-12-29T20:09:25Z |
 
 ## 博客索引
 
@@ -39,7 +39,7 @@
 | [316](https://icourse.club/user/316) | [www.zhihu.com/people/gai-nie-39](http://www.zhihu.com/people/gai-nie-39) | 拒绝自动检查 | 2026-12-06 |
 | [320](https://icourse.club/user/320) | [ewind.us](http://ewind.us/) | 已重定向 | 2026-12-06 |
 | [385](https://icourse.club/user/385) | [eipi10ydz.github.io](http://eipi10ydz.github.io/) | 已重定向 | 2026-12-06 |
-| [397](https://icourse.club/user/397) | [parlorpink.weebly.com](http://parlorpink.weebly.com/) | 拒绝自动检查 | 2026-12-06 |
+| [397](https://icourse.club/user/397) | [parlorpink.weebly.com](http://parlorpink.weebly.com/) | HTTP 4xx | 2026-12-06 |
 | [444](https://icourse.club/user/444) | [home.ustc.edu.cn/~ming9510](http://home.ustc.edu.cn/~ming9510) | HTTP 4xx | 2026-12-06 |
 | [450](https://icourse.club/user/450) | [0x01.me](http://0x01.me/) | 已重定向 | 2026-12-06 |
 | [455](https://icourse.club/user/455) | [ustczf.com](http://ustczf.com/) | 拒绝自动检查 | 2026-12-06 |
@@ -251,6 +251,7 @@
 | [14464](https://icourse.club/user/14464) | [crazyaiden233.github.io](https://crazyaiden233.github.io/) | 可访问 | 2026-12-06 |
 | [15351](https://icourse.club/user/15351) | [jingyizhang05.github.io](https://jingyizhang05.github.io/) | 可访问 | 2026-12-06 |
 | [15982](https://icourse.club/user/15982) | [lodetech.ustc.edu.cn](http://lodetech.ustc.edu.cn/) | 可访问 | 2026-12-06 |
+| [16112](https://icourse.club/user/16112) | [lifelessrat2.github.io](https://lifelessrat2.github.io/) | 可访问 | 2026-12-29 |
 | [16379](https://icourse.club/user/16379) | [staff.ustc.edu.cn/~hzli](http://staff.ustc.edu.cn/~hzli/) | 可访问 | 2026-12-06 |
 | [16384](https://icourse.club/user/16384) | [kdelab.ustc.edu.cn/~jpq](https://kdelab.ustc.edu.cn/~jpq/) | 可访问 | 2026-12-06 |
 | [16453](https://icourse.club/user/16453) | [www.lylighte.cc](https://www.lylighte.cc/) | 可访问 | 2026-12-06 |
