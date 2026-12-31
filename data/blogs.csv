@@ -12,7 +12,7 @@ user_id,profile_url,blog_url,health_status,last_confirmed_at
 121,https://icourse.club/user/121,https://www.zhangjy9610.me/index-cn.html,reachable,2026-12-06T19:44:56Z
 190,https://icourse.club/user/190,http://peijunz.github.io/,client_error,2026-12-06T19:44:59Z
 316,https://icourse.club/user/316,http://www.zhihu.com/people/gai-nie-39,blocked,2026-12-06T19:45:02Z
-320,https://icourse.club/user/320,http://ewind.us/,redirected,2026-12-06T19:45:05Z
+320,https://icourse.club/user/320,http://ewind.us/,reachable,2026-12-06T19:45:05Z
 385,https://icourse.club/user/385,http://eipi10ydz.github.io/,redirected,2026-12-06T19:45:09Z
 397,https://icourse.club/user/397,http://parlorpink.weebly.com/,client_error,2026-12-06T19:45:11Z
 444,https://icourse.club/user/444,http://home.ustc.edu.cn/~ming9510,client_error,2026-12-06T19:45:14Z
@@ -82,7 +82,7 @@ user_id,profile_url,blog_url,health_status,last_confirmed_at
 3423,https://icourse.club/user/3423,http://home.ustc.edu.cn/~wxl20010508,client_error,2026-12-06T19:48:26Z
 3440,https://icourse.club/user/3440,http://home.ustc.edu.cn/~zyx240014,client_error,2026-12-06T19:48:29Z
 3502,https://icourse.club/user/3502,http://home.ustc.edu.cn/~lyq010303/,reachable,2026-12-06T19:48:33Z
-3537,https://icourse.club/user/3537,https://scholar.google.com/citations?user=JD58ZWQAAAAJ&hl=zh-CN,reachable,2026-12-06T19:48:35Z
+3537,https://icourse.club/user/3537,https://scholar.google.com/citations?user=JD58ZWQAAAAJ&hl=zh-CN,pending_failure,2026-12-06T19:48:35Z
 3552,https://icourse.club/user/3552,https://jiming.site/,reachable,2026-12-06T19:48:38Z
 3598,https://icourse.club/user/3598,https://www.zhihu.com/people/liu-xing-yu-72-53,blocked,2026-12-06T19:48:41Z
 3601,https://icourse.club/user/3601,https://he-jiazhi.github.io/,reachable,2026-12-06T19:48:44Z
@@ -107,7 +107,7 @@ user_id,profile_url,blog_url,health_status,last_confirmed_at
 4619,https://icourse.club/user/4619,https://www.bilibili.com/video/BV1ea4y1W7x1/,reachable,2026-12-06T19:49:40Z
 4631,https://icourse.club/user/4631,https://icourse.club/user/4631,reachable,2026-12-06T19:49:44Z
 4734,https://icourse.club/user/4734,http://home.ustc.edu.cn/~wyx_mail/,client_error,2026-12-06T19:49:47Z
-4754,https://icourse.club/user/4754,http://zhichenzzz.github.io/,redirected,2026-12-06T19:49:49Z
+4754,https://icourse.club/user/4754,http://zhichenzzz.github.io/,pending_failure,2026-12-06T19:49:49Z
 4811,https://icourse.club/user/4811,http://home.ustc.edu.cn/~lixuanyu/main_en/home.html,client_error,2026-12-06T19:49:52Z
 4908,https://icourse.club/user/4908,http://staff.ustc.edu.cn/~zbtang/,reachable,2026-12-06T19:49:55Z
 4979,https://icourse.club/user/4979,http://staff.ustc.edu.cn/~hstan/,reachable,2026-12-06T19:49:58Z
@@ -142,7 +142,7 @@ user_id,profile_url,blog_url,health_status,last_confirmed_at
 7050,https://icourse.club/user/7050,http://home.ustc.edu.cn/~fa1247/,reachable,2026-12-06T19:51:23Z
 7051,https://icourse.club/user/7051,https://github.com/Schordinger-Ronin,reachable,2026-12-06T19:51:26Z
 7088,https://icourse.club/user/7088,http://home.ustc.edu.cn/~liangjh/,reachable,2026-12-06T19:51:29Z
-7214,https://icourse.club/user/7214,http://www.cztcode.com/,redirected,2026-12-06T19:51:33Z
+7214,https://icourse.club/user/7214,http://www.cztcode.com/,pending_failure,2026-12-06T19:51:33Z
 7230,https://icourse.club/user/7230,https://www.cnblogs.com/wysngblogs/,redirected,2026-12-06T19:51:35Z
 7302,https://icourse.club/user/7302,http://ricepud.com/,reachable,2026-12-20T19:43:12Z
 7395,https://icourse.club/user/7395,https://langlang-02.github.io/,reachable,2026-12-06T19:51:38Z
@@ -171,7 +171,7 @@ user_id,profile_url,blog_url,health_status,last_confirmed_at
 9263,https://icourse.club/user/9263,https://smart-ustc.github.io/,reachable,2026-12-06T19:52:47Z
 9332,https://icourse.club/user/9332,https://blog.huarenjian.cn/,dns_error,2026-12-06T19:52:50Z
 9427,https://icourse.club/user/9427,https://gzy02.github.io/,reachable,2026-12-06T19:52:53Z
-9462,https://icourse.club/user/9462,http://ys.mihoyo.com/,redirected,2026-12-06T19:52:56Z
+9462,https://icourse.club/user/9462,http://ys.mihoyo.com/,pending_failure,2026-12-06T19:52:56Z
 9558,https://icourse.club/user/9558,https://fuchow.github.io/,reachable,2026-12-06T19:52:59Z
 9641,https://icourse.club/user/9641,https://github.com/duxiaoyang-creator/USTC-Course-Materials,reachable,2026-12-06T19:53:02Z
 9711,https://icourse.club/user/9711,http://xn--fiqq6k45cmxcf2df98d.com/,redirected,2026-12-06T19:53:05Z
@@ -206,7 +206,7 @@ user_id,profile_url,blog_url,health_status,last_confirmed_at
 12355,https://icourse.club/user/12355,https://mainsub.cc/,reachable,2026-12-06T19:54:31Z
 12369,https://icourse.club/user/12369,http://miaoning.space/,dns_error,2026-12-06T19:54:34Z
 12522,https://icourse.club/user/12522,https://map.bemanicn.com/,reachable,2026-12-06T19:54:36Z
-12531,https://icourse.club/user/12531,https://b23.tv/vdeRcez,reachable,2026-12-06T19:54:39Z
+12531,https://icourse.club/user/12531,https://b23.tv/vdeRcez,redirected,2026-12-06T19:54:39Z
 12545,https://icourse.club/user/12545,https://marx.ustc.edu.cn/2025/0304/c30298a675471/page.htm,reachable,2026-12-06T19:54:43Z
 12883,https://icourse.club/user/12883,https://baike.baidu.com/item/%E7%BB%B4%E5%B0%BC/4322,blocked,2026-12-06T19:54:45Z
 12895,https://icourse.club/user/12895,http://lianghw.ustc.edu.cn/index.php,reachable,2026-12-06T19:54:48Z
