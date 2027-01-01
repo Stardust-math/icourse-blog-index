@@ -13,12 +13,12 @@
 | 指标 | 当前值 |
 |---|---:|
 | 初始化状态 | `complete` |
-| 已记录 ID | 26,371 |
-| 最高已尝试 ID | 26,371 |
+| 已记录 ID | 26,435 |
+| 最高已尝试 ID | 26,435 |
 | 最高已确认用户 ID | 26,321 |
 | 已确认博客 | 243 |
-| 公开 / 隐藏 / 不存在 / 未决 | 25,149 / 924 / 275 / 23 |
-| 最近成功更新 | 2026-12-31T20:06:24Z |
+| 公开 / 隐藏 / 不存在 / 未决 | 25,149 / 924 / 339 / 23 |
+| 最近成功更新 | 2027-01-01T20:06:16Z |
 
 ## 博客索引
 
@@ -226,7 +226,7 @@
 | [11997](https://icourse.club/user/11997) | [www.zhihu.com/people/randolph-36-94-59](https://www.zhihu.com/people/randolph-36-94-59) | 拒绝自动检查 | 2026-12-06 |
 | [12022](https://icourse.club/user/12022) | [www.deartutu.com](http://www.deartutu.com/) | 检查超时 | 2026-12-06 |
 | [12186](https://icourse.club/user/12186) | [github.com/yzguo](https://github.com/yzguo) | 可访问 | 2026-12-06 |
-| [12276](https://icourse.club/user/12276) | [xef2.top](https://xef2.top/) | 可访问 | 2026-12-06 |
+| [12276](https://icourse.club/user/12276) | [xef2.top](https://xef2.top/) | 待复核 | 2026-12-06 |
 | [12308](https://icourse.club/user/12308) | [bauklotze.vercel.app](https://bauklotze.vercel.app/) | 可访问 | 2026-12-06 |
 | [12355](https://icourse.club/user/12355) | [mainsub.cc](https://mainsub.cc/) | 可访问 | 2026-12-06 |
 | [12369](https://icourse.club/user/12369) | [miaoning.space](http://miaoning.space/) | DNS 错误 | 2026-12-06 |
